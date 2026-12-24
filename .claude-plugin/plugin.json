@@ -1,8 +1,8 @@
 {
   "name": "fit-file-forge",
   "displayName": "Fit File Forge",
-  "version": "1.2.1",
-  "description": "Ask about your training and put workouts on your Garmin watch from a conversation: session debriefs, fitness and form, race predictions, and structured workouts built from plain language.",
+  "version": "1.2.2",
+  "description": "Analyze Garmin activities, compare laps and track training load. Build structured workouts from plain language and send them to Garmin Connect after you confirm.",
   "author": {
     "name": "Forge Labs LLC",
     "url": "https://www.fitfileforge.com"
@@ -14,6 +14,7 @@
     "running",
     "cycling",
     "triathlon",
+    "swimming",
     "training",
     "garmin",
     "workouts",
