@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fit-file-forge",
-  "version": "1.2.1",
-  "description": "Ask about your training and put workouts on your Garmin watch from a conversation: session analysis, fitness and form, race predictions, and structured workouts built from plain language.",
+  "version": "1.2.2",
+  "description": "Analyze Garmin activities, compare laps and track training load. Build structured workouts from plain language and send them to Garmin Connect after you confirm.",
   "author": {
     "name": "Forge Labs LLC",
     "email": "support@fitfileforge.com",
@@ -25,8 +25,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Fit File Forge",
-        "shortDescription": "Your training, analyzed",
-        "longDescription": "Fit File Forge connects ChatGPT to your endurance training. Ask how a session went and get a detailed analysis from your real data: pacing and splits, heart rate and power, climbing, time in zones and a chart of the whole session. Ask whether your fitness is building, how fatigued you are, or what time is realistic for your next 5K, half or marathon. Describe a workout in plain words (\"6 × 800 m at 5K pace on Thursday\") and Fit File Forge builds a valid structured Garmin workout, shows it, and sends it to your watch only when you ask.\n\nFor runners, cyclists, swimmers and triathletes who train with a Garmin watch and use Fit File Forge (fitfileforge.com). You sign in with your Fit File Forge account; activity data needs Garmin Connect linked in Fit File Forge with activity sharing on.\n\nWhat it never shares: GPS locations or routes, original activity files, or health data such as sleep or HRV (Fit File Forge doesn't collect it). You choose what ChatGPT may see and do when you connect, and you can disconnect at any time. Training information only, not medical advice.",
+        "shortDescription": "Analyze Garmin activities and build workouts",
+        "longDescription": "Compare your last two Garmin long runs, see each work lap in an interval session or ask how your cycling power changed over a training block. Fit File Forge brings activity summaries, splits, training load, race predictions and your calendar into ChatGPT. Runners, cyclists, swimmers and triathletes can also describe a structured workout in plain language, review the steps and send it to Garmin Connect after confirming.\n\nSign in with Fit File Forge and choose what ChatGPT can see and do. You can review stored activities on every plan. New activities require Garmin Connect activity sharing and sync access. Building and sending require a plan that includes those features.\n\nFit File Forge never shares GPS locations, routes or original activity files. It does not collect sleep or HRV. Disconnect at any time. Training information is for general use only.",
         "developerName": "Forge Labs LLC",
         "category": "Data & Analytics",
         "capabilities": [
@@ -42,9 +42,9 @@
         "privacyPolicyURL": "https://www.fitfileforge.com/privacy",
         "termsOfServiceURL": "https://www.fitfileforge.com/terms",
         "defaultPrompt": [
+          "Compare my last two long runs.",
           "Analyze my latest workout in detail.",
-          "Am I getting fitter? Show my last 12 weeks.",
-          "Build me 6 × 800 m at 5K pace for Thursday."
+          "Build me 6 × 800 m at 5K pace with 80-second jogs. Show me the steps before sending."
         ],
         "brandColor": "#4A6B00",
         "brandColorDark": "#D4FF00",
@@ -101,11 +101,11 @@
           ]
         },
         "commerce": false,
-        "commerce_description": "The plugin does not sell anything or take payments. Most tools need a Fit File Forge plan; when an account doesn't have one, the tool says so and links to an informational plans page.",
+        "commerce_description": "The plugin does not take payments. Reading stored training history works on every plan. Building and sending require an eligible plan. A restricted tool links to informational plan details.",
         "demo_recording_url": "https://youtu.be/DaK-d3GXkrs"
       },
       "publication": {
-        "release_notes": "Initial release: session analysis (summaries, splits, cleaned time series), fitness and form, trends, race predictions and best efforts, the training calendar, and building, editing, scheduling and sending structured Garmin workouts.",
+        "release_notes": "Updated setup guidance, examples and plan requirements for reviewing Garmin activities and building workouts. No change to tools or permissions.",
         "countries": []
       }
     }

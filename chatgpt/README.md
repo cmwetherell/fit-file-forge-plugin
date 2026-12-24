@@ -1,18 +1,16 @@
 # Fit File Forge for ChatGPT
 
-Fit File Forge lets you ask about your training and put workouts on your Garmin watch from a conversation. Ask how this morning's intervals went, whether your fitness is building, or what's realistic for Sunday's 10K, and ChatGPT answers from your own data. Describe a workout in plain words ("4 × 8 min at threshold on Thursday") and Fit File Forge builds a valid Garmin workout and, when you confirm, sends it to your watch.
+Compare your Garmin runs, check your cycling power or break a swim into work and rest intervals in ChatGPT. Start with your own training history. You can also describe a structured workout, review the steps and send it to Garmin Connect after you confirm.
 
-## Use it
+## Connect and ask your first question
 
-1. Connect **Fit File Forge** in ChatGPT and sign in with your Fit File Forge account. Activity data needs Garmin Connect linked in Fit File Forge with activity sharing on; see https://www.fitfileforge.com/ai for setup.
-2. Ask about a session, a week or a block, for example:
-   - "Analyze my latest workout in detail."
-   - "Am I getting fitter? Show my last 12 weeks."
-   - "What's my predicted 5K time?"
-   - "Build me 6 × 800 m at 5K pace for Thursday."
-3. Nothing is sent to your watch until you confirm it.
+1. Open [Fit File Forge in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac4370294108191bd78786b8081ccf6), choose **Connect**, sign in to Fit File Forge and choose your permissions. Activity access is enough to compare recorded laps.
+2. To import new activities, link Garmin Connect to Fit File Forge and enable activity sharing. Sync requires access through your plan or an eligible first look. You can read previously imported activities on every plan.
+3. Try **“Compare my last two long runs.”** Ask for distance, pace and elevation gain before drawing conclusions. If you have only one run, ask for its lap splits instead.
 
-The skills in this plugin guide ChatGPT through debriefing a session and planning a week safely with Fit File Forge's tools.
+## Build a workout
+
+With a plan that includes building and sending, try “Build 6 × 800 m at 5K pace with 80-second jogs for Thursday. Show me the steps first.” Check the date, units and recovery. Confirm the send only when the workout looks right, then sync your watch.
 
 ## Data
 
